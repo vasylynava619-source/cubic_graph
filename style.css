@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background: white;
+    background: #f5f7fa;
     margin: 0;
     padding: 20px;
     color: #222;
@@ -12,7 +12,7 @@ h2 {
 }
 
 #controls {
-     max-width: 700px;
+    max-width: 950px;
     margin: 0 auto 20px auto;
     padding: 15px;
     background: #fff;
@@ -25,13 +25,13 @@ h2 {
     justify-content: center;
 }
 
-#control label {
+#controls label {
     font-weight: bold;
 }
 
 #controls input,
 #controls select {
-    width: 70px;
+    width: 80px;
     padding: 5px;
     border: 1px solid #bbb;
     border-radius: 4px;
@@ -53,7 +53,7 @@ h2 {
 }
 
 #chartBox {
-    max-width: 900px;
+    max-width: 950px;
     margin: 0 auto;
     background: #fff;
     padding: 15px;
